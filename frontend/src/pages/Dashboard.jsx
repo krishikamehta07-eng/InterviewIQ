@@ -1,5 +1,11 @@
 function Dashboard() {
-  return <h1>Dashboard</h1>;
+  return (
+    <div className="min-h-screen flex items-center justify-center">
+      <h1 className="text-5xl font-bold">
+        Dashboard Page
+      </h1>
+    </div>
+  );
 }
 
 export default Dashboard;
